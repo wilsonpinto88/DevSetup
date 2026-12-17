@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "context-mode": {
+      "type": "local",
+      "command": "node",
+      "args": ["C:\\nvm4w\\nodejs\\node_modules\\context-mode\\server.mjs", "--agent", "copilot-cli"],
+      "tools": ["*"]
+    }
+  }
+}

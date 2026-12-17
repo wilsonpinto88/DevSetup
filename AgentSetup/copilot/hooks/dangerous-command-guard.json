@@ -4,7 +4,7 @@
     "preToolUse": [
       {
         "type": "command",
-        "matcher": "^shell$",
+        "matcher": "^(shell|powershell|bash)$",
         "bash": "bash \"$HOME/.copilot/hooks/scripts/dangerous-command-guard.sh\"",
         "powershell": "pwsh -NoProfile -File \"$env:USERPROFILE\\.copilot\\hooks\\scripts\\dangerous-command-guard.ps1\"",
         "timeoutSec": 5

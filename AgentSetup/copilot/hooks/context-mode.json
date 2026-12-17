@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [{ "type": "command", "command": "node \"C:\\nvm4w\\nodejs\\node_modules\\context-mode\\hook.mjs\" --agent copilot-cli", "timeoutSec": 5 }],
+    "postToolUse": [{ "type": "command", "command": "node \"C:\\nvm4w\\nodejs\\node_modules\\context-mode\\hook.mjs\" --agent copilot-cli", "timeoutSec": 5 }],
+    "sessionStart": [{ "type": "command", "command": "node \"C:\\nvm4w\\nodejs\\node_modules\\context-mode\\hook.mjs\" --agent copilot-cli", "timeoutSec": 5 }],
+    "userPromptSubmitted": [{ "type": "command", "command": "node \"C:\\nvm4w\\nodejs\\node_modules\\context-mode\\hook.mjs\" --agent copilot-cli", "timeoutSec": 5 }]
+  }
+}
